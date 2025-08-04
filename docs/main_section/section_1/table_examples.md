@@ -74,10 +74,11 @@
    </tr>
 </table>
 
-[![Open Excalidraw](/_static/main_section/excalidraw.png)](http://localhost:3000/#json=ePBagrkB8qtVwRy_Ut61_,SuEKCnLyW3cPuozTIGqVvQ)
+![Open Excalidraw](/_static/main_section/excalidraw.png)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/aVymrt7QiJA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+![excalidraw_simple.png](/_static/main_section/excalidraw_simple.png)
 
-<!-- <iframe width="560" height="315" src="https://excalidraw.com/#json=eiO8LblI39EQdat2VBWee,N0MEufMEwRZyqVBsBt-TdQ"></iframe> -->
+
+
 
 
