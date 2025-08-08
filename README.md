@@ -3,7 +3,7 @@
 git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
 
 ```
-
+![Structure](img/PFX_docs_structure.png)
 ## Structure:
 docs - raw editable Markdown files
 myst-editor - handy WYSIWYG editor for MD files in 'docs' directory
