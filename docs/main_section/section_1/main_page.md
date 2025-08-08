@@ -160,6 +160,8 @@ Dropdown content
 External link to the github {git_issue}`123`.
 
 
+eia
+
 
 [^myref]: This is an auto-numbered footnote definition.
 [^3]: This is a manually-numbered footnote definition.

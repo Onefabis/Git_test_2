@@ -1,5 +1,5 @@
 (get-started)=
-# 🚀 Get Started
+# Get Started
 
 
 ## H2 First title
@@ -10,7 +10,6 @@
 |----------|----------|----------|
 | Row 1    | Data     | More     |
 | Row 2    | Text     | Stuff    |
-
 
 ```{list-table} Table Title
 :widths: 5 10 10 50
@@ -32,6 +31,7 @@
   - Stuff
   - Extra
 ```
+
 
 \
 
@@ -74,11 +74,11 @@
    </tr>
 </table>
 
-![Open Excalidraw](/_static/main_section/excalidraw.png)
 
-![excalidraw_simple.png](/_static/main_section/excalidraw_simple.png)
+![image](/_static/main_section/section_1/0015.jpg)
 
+![Open Excalidraw](/_static/main_section/excalidraw10.png)
 
+![excalidraw_simple.png](/_static/main_section/excalidraw_simple_0001.png)
 
-
-
+![die](/_static/main_section/section_1/die.png)
