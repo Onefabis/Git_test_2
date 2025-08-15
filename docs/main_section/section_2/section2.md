@@ -29,5 +29,6 @@ This is a directive with a `name` option
 
 Test
 
-- [ ] An item that needs doing
+- [ ] An item that needs doing
+
 - [x] An item that is complete
