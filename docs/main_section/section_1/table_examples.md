@@ -75,7 +75,7 @@
 </table>
 
 
-![image](/_static/main_section/section_1/0022.jpg)
+![image](/_static/main_section/section_1/0022.png)
 
 ![Open Excalidraw](/_static/main_section/excalidraw10.png)
 
