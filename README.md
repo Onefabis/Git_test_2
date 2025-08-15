@@ -11,12 +11,17 @@ sphinx - advanced documentation generator. It converts MD in 'docs' directory to
 
 ## Fast usage:
 1. Install latest python
-2. Go to the new directory **PFX_docs_project**
-3. Run `python -m venv venv` at the current git directory
-4. Activate it `venv/Scripts/activate` (on Win OS)
+2. Go to the new directory `cd PFX_docs_project/sphinx`
+3. Create python env for sphinx: `python -m venv sphinx_venv`
+4. Activate python env `sphinx_venv/Scripts/activate`
 5. Then run `pip install -r requirements.txt`
-6. Now you can launch **launch_sphinx_editor_server.bat** if you want to use WYSIWYG editor in your default browser
-7. And then you can use **build_sphinx.bat** if you want to generate HTML static docs from MD files.
+6. After installation complete, deactivate python environment for sphinx: `deactivate`
+7. Then go to the myst directory: `cd ../myst-editor`
+8. Run `python -m venv myst_venv`
+9. Activate it `myst_venv/Scripts/activate` (on Win OS)
+10. Then run `pip install -r requirements.txt`
+11. Now you can launch **launch_sphinx_editor_server.bat** if you want to use WYSIWYG editor in your default browser
+12. And then you can use **build_sphinx.bat** if you want to generate HTML static docs from MD files.
 
 ## Myst-editor development:
 1. Go to the `myst-editor` folder
