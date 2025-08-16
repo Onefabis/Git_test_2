@@ -14,8 +14,11 @@
 git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
 
 ```
+# Quick Automatic Setup:
 
-# Quick Start Guide
+Simply run install.bat
+
+# Quick Manual Setup:
 
 ## 1. Sphinx Setup
 
