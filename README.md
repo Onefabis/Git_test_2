@@ -26,4 +26,5 @@ sphinx - advanced documentation generator. It converts MD in 'docs' directory to
 ## Myst-editor development:
 1. Go to the `myst-editor` folder
 2. Install required `npm install vite@^6.0.0`
-3. Then run ```npm i && npm run build``` it shoud create dist folder under `myst-editor/src/`
+3. Before the first build, make sure that you run the command in the PowerShell with memory increased for the vite build: `$env:NODE_OPTIONS="--max-old-space-size=8192"`
+4. Then run ```npm i && npm run build``` it shoud create dist folder under `myst-editor/src/`
