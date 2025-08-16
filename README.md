@@ -1,8 +1,4 @@
-## Installation:
-```bash
-git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
 
-```
 ![Structure](img/PFX_docs_structure.png)
 
 # Project Structure
@@ -12,6 +8,12 @@ git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
 - **sphinx** – Advanced documentation generator that converts Markdown in the `docs` directory into static HTML documentation.  
 
 ---
+
+## Installation:
+```bash
+git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
+
+```
 
 # Quick Start Guide
 
