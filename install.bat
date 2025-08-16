@@ -1,15 +1,4 @@
 @echo off
-REM =========================================
-REM Clone the repository and setup environments
-REM =========================================
-
-REM --- Clone the repository with submodules ---
-git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
-IF ERRORLEVEL 1 (
-    echo Failed to clone repository. Make sure Git is installed and the folder does not already exist.
-    pause
-    exit /b 1
-)
 
 REM --- Go to the Sphinx directory ---
 cd PFX_docs_project\sphinx
