@@ -1,9 +1,9 @@
 @echo off
 
 REM --- Go to the Sphinx directory ---
-cd PFX_docs_project\sphinx
+cd sphinx
 IF ERRORLEVEL 1 (
-    echo Failed to navigate to PFX_docs_project\sphinx
+    echo Failed to navigate to sphinx
     pause
     exit /b 1
 )
@@ -42,4 +42,8 @@ myst_venv\Scripts\python.exe -m pip install -r requirements.txt
 
 echo.
 echo Setup complete!
+
+REM --- Launch the Sphinx WYSIWYG editor server ---
+call launch_sphinx_editor_server.bat
+
 pause
