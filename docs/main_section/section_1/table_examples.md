@@ -1,9 +1,6 @@
 (get-started)=
 # Get Started
 
-
-## H2 First title
-
 ## H2 Table examples
 
 | Column A | Column B | Column C |
