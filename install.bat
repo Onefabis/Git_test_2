@@ -44,6 +44,6 @@ echo.
 echo Setup complete!
 
 REM --- Launch the Sphinx WYSIWYG editor server ---
-call launch_sphinx_editor_server.bat
+call launch_myst_editor_server.bat
 
 pause
