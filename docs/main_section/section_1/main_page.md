@@ -11,7 +11,7 @@ Text
 
 {octicon}`heart-fill;1em;sd-text-danger` Octicon
 
-❤️ Emoji
+❤️ Emojii
 
 ```{attention}
   Climate change is real.
