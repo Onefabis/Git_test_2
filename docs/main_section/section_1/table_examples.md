@@ -8,6 +8,7 @@
 | Row 1    | Data     | More     |
 | Row 2    | Text     | Stuff    |
 
+
 ```{list-table} Table Title
 :widths: 5 10 10 50
 :align: right
@@ -28,6 +29,7 @@
   - Stuff
   - Extra
 ```
+
 
 
 \
