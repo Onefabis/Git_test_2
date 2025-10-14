@@ -13,7 +13,5 @@ Harper operates globally, even when offline. Since your data remains on your dev
 The best part: Harper can give you feedback instantly.
 For most documents, Harper can serve up suggestions in
 under 10 milliseconds.
-
-
+tshs
 devdoc newfeature doc main additional
-25 commit
