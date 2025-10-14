@@ -16,7 +16,7 @@ flowchart LR
     click E "../section_2/section2.html#paragraph-target"
     click F "../section_2/section2.html#span-target"
 ~~~
-
+t 
 ~~~mermaid
 graph TD;
     A-->B;
