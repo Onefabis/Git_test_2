@@ -8,9 +8,6 @@ main_page
 main_section/index
 
 ```
-35 commit
-
-
-
+33 commit
 
 
