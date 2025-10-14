@@ -10,8 +10,4 @@ emails, or other formal forms of communication.
 
 Harper operates globally, even when offline. Since your data remains on your device, you don’t need to worry about us selling or using it for training large language models, even if there are potential consequences.
 
-The best part: Harper can give you feedback instantly.
-For most documents, Harper can serve up suggestions in
-under 10 milliseconds.
-tshs
-devdoc newfeature doc main additional
+32 commit
