@@ -3,22 +3,24 @@ setlocal enabledelayedexpansion
 
 echo Checking for Python 3 installation...
 
-REM --- Try to find Python 3 executables ---
-for %%P in (python.exe py.exe) do (
+REM --- Try to find Python 3 executable from system PATH ---
+set "PYTHON_CMD="
+
+for %%P in (python.exe py.exe python3.exe) do (
     for /f "tokens=2 delims= " %%V in ('%%P --version 2^>^&1') do (
         echo Found %%P version %%V
         echo %%V | findstr /b "3." >nul
         if !errorlevel! == 0 (
-            set PYTHON_CMD=%%P
+            set "PYTHON_CMD=%%P"
             goto :FoundPython3
         )
     )
 )
 
-REM --- If no Python 3 found, open python.org ---
+REM --- No Python 3 found ---
 echo.
-echo Python 3 not found. Please install Python 3 from the official website.
-start https://www.python.org
+echo Python 3 not found. Please install it from the official website.
+start https://www.python.org/downloads/
 pause
 exit /b 1
 
