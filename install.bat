@@ -1,4 +1,30 @@
 @echo off
+setlocal enabledelayedexpansion
+
+echo Checking for Python 3 installation...
+
+REM --- Try to find Python 3 executables ---
+for %%P in (python.exe py.exe) do (
+    for /f "tokens=2 delims= " %%V in ('%%P --version 2^>^&1') do (
+        echo Found %%P version %%V
+        echo %%V | findstr /b "3." >nul
+        if !errorlevel! == 0 (
+            set PYTHON_CMD=%%P
+            goto :FoundPython3
+        )
+    )
+)
+
+REM --- If no Python 3 found, open python.org ---
+echo.
+echo Python 3 not found. Please install Python 3 from the official website.
+start https://www.python.org
+pause
+exit /b 1
+
+:FoundPython3
+echo Using !PYTHON_CMD! for virtual environments.
+echo.
 
 REM --- Go to the Sphinx directory ---
 cd sphinx
@@ -9,7 +35,7 @@ IF ERRORLEVEL 1 (
 )
 
 REM --- Create Python virtual environment for Sphinx ---
-python -m venv sphinx_venv
+!PYTHON_CMD! -m venv sphinx_venv
 IF ERRORLEVEL 1 (
     echo Failed to create Sphinx virtual environment
     pause
@@ -29,7 +55,7 @@ IF ERRORLEVEL 1 (
 )
 
 REM --- Create Python virtual environment for Myst-Editor ---
-python -m venv myst_venv
+!PYTHON_CMD! -m venv myst_venv
 IF ERRORLEVEL 1 (
     echo Failed to create Myst-Editor virtual environment
     pause

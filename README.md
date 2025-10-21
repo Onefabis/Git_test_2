@@ -10,6 +10,11 @@
 ---
 
 ## Installation:
+
+# Initial setup:
+
+Install git.exe if it doesn't installed yet - https://git-scm.com/install/windows
+
 ```bash
 git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
 
