@@ -21,7 +21,7 @@ aieatsh
   - Data ![](/_static/main_section/zara.jpg)
   - Extra 1
   - Extra 2
-* - Row 2
+* - Row 2 ths
   - ```{image} /_static/main_section/zara.jpg
     :alt: Resized image
     :width: 50%
@@ -30,7 +30,7 @@ aieatsh
   - Extra
 ```
 
-
+tstie
 
 \
 
