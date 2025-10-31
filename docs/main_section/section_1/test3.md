@@ -1,3 +1,5 @@
+# General page with examples
+
 There are some cases where the standard grammar
 checkers don't cut it. That's where Harper comes in handy.
 
