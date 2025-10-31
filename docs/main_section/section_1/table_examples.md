@@ -1,4 +1,3 @@
-(get-started)=
 # Get Started
 
 ## H2 Table examples
@@ -12,7 +11,6 @@ aieatsh
 ```{list-table} Table Title
 :widths: 5 10 10 50
 :align: right
-:header-rows: 1e
 * - Column A
   - Column B 
   - Column C

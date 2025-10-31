@@ -4,9 +4,7 @@
 ```{admonition} Custom titled admonition
 Text
 ```
-<project:table_examples.md#-get-started>
 
-[Link to Get-started](table_examples.md#heading-target)
 ## H2 Title
 
 {octicon}`heart-fill;1em;sd-text-danger` Octicon
@@ -126,7 +124,6 @@ H{sub}`2`O, and 4{sup}`th` of July
 
 
 **strong**, _emphasis_, `literal text`, \*escaped symbols\*
-~~strikethrough with *emphasis*~~
 
 **Fleas** \
 Adam \
