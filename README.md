@@ -21,7 +21,7 @@ git clone --recurse-submodules https://github.com/Onefabis/PFX_docs_project
 ```
 # Quick Automatic Setup:
 
-Simply run install.bat
+Simply run install.bat in root directory. It will prepare local project for initial usage.
 
 # Quick Manual Setup:
 
